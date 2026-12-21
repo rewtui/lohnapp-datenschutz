@@ -1,6 +1,6 @@
 # Datenschutzerklärung – LohnApp – Lohn & Dienstplan
 
-**Stand: 5. Dezember 2026**
+**Stand: 21. Dezember 2026**
 
 ## 1. Verantwortlicher
 
@@ -40,9 +40,9 @@ Die Verarbeitung erfolgt grundsätzlich lokal auf dem Gerät. Die Daten werden n
 
 ## 4. Lokale Speicherung und PDF-Import
 
-Die App speichert die für ihre Funktionen erforderlichen Informationen lokal auf dem Apple-Gerät. Dazu gehören insbesondere Dienstpläne, Lohnprofile, Abrechnungsdaten und Einstellungen.
+Die App speichert die für ihre Funktionen erforderlichen Informationen lokal auf dem Gerät des Nutzers (iPhone/iPad oder Android-Gerät). Dazu gehören insbesondere Dienstpläne, Lohnprofile, Abrechnungsdaten und Einstellungen.
 
-Der PDF-Import kann über die App oder die zugehörige iOS-Share-Extension erfolgen. Die Share-Extension übergibt importierte PDF-Dateien über einen gemeinsamen lokalen App-Speicher an die Hauptanwendung.
+Der PDF-Import kann über die App oder die zugehörige iOS-Share-Extension erfolgen. Die Share-Extension übergibt importierte PDF-Dateien über einen gemeinsamen lokalen App-Speicher an die Hauptanwendung. Unter Android kann der PDF-Import zusätzlich über die Teilen-Funktion des Systems erfolgen; die Datei wird dabei nur an die App auf demselben Gerät übergeben.
 
 Eine automatische Übermittlung dieser Dateien an einen externen Server des App-Betreibers findet nach der vorgesehenen Funktionsweise nicht statt.
 
@@ -87,7 +87,36 @@ Die Übermittlung von Lohnabrechnungen oder anderen persönlichen Dokumenten ist
 
 Für die Übermittlung und Speicherung von E-Mails wird der vom Betreiber verwendete E-Mail-Dienst eingesetzt. Dabei können personenbezogene Daten auch durch den jeweiligen E-Mail-Dienstanbieter verarbeitet werden.
 
-## 7. Hosting dieser Datenschutzerklärung über GitHub Pages
+## 7. Werbung (Google AdMob)
+
+In der kostenlosen Version zeigt die App Werbebanner an. Dafür wird der Dienst Google AdMob der Google Ireland Limited, Gordon House, Barrow Street, Dublin 4, Irland („Google“) eingesetzt.
+
+Vor dem ersten Laden von Werbung fragt die App über die Einwilligungsplattform von Google (User Messaging Platform) nach der Einwilligung des Nutzers, sofern diese gesetzlich erforderlich ist. Die Auswahl kann jederzeit in der App unter Einstellungen → „Datenschutzeinstellungen für Werbung“ geändert werden.
+
+Beim Laden von Werbung können insbesondere folgende Daten an Google übermittelt werden:
+
+- Werbe-ID des Geräts (Android-Werbe-ID bzw. Apple IDFA, sofern freigegeben)
+- IP-Adresse
+- Geräte- und Systeminformationen (z. B. Modell, Betriebssystemversion, Spracheinstellung)
+- Informationen zur Interaktion mit der Werbung (Einblendungen, Klicks)
+- ungefährer Standort, abgeleitet aus der IP-Adresse
+
+Ohne Einwilligung werden, soweit möglich, nur nicht personalisierte Anzeigen ausgeliefert.
+
+Dienstpläne, Lohnabrechnungen, Steuerklassen oder Berechnungsergebnisse werden nicht an Google übermittelt.
+
+Rechtsgrundlage ist die Einwilligung des Nutzers (Art. 6 Abs. 1 lit. a DSGVO, § 25 Abs. 1 TDDDG). Google kann Daten auch in den USA verarbeiten; Google ist nach dem EU-US Data Privacy Framework zertifiziert. Weitere Informationen:
+
+- https://policies.google.com/privacy
+- https://policies.google.com/technologies/partner-sites
+
+## 8. Käufe in der App
+
+Die App bietet einen optionalen Kauf an, mit dem die Werbung entfernt wird. Der Kauf wird vollständig über den App Store von Apple bzw. über Google Play abgewickelt. Zahlungsdaten erhält der Betreiber nicht. Die App erfährt nur, ob der Kauf erfolgt ist, um die Werbung auszublenden.
+
+Es gelten die Datenschutzbestimmungen von Apple (https://www.apple.com/legal/privacy/) bzw. Google (https://policies.google.com/privacy). Rechtsgrundlage ist die Erfüllung des Vertrags (Art. 6 Abs. 1 lit. b DSGVO).
+
+## 9. Hosting dieser Datenschutzerklärung über GitHub Pages
 
 Diese Datenschutzerklärung wird über GitHub Pages bereitgestellt.
 
@@ -107,19 +136,20 @@ Auf diese Verarbeitung durch GitHub hat der App-Betreiber keinen unmittelbaren E
 
 https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement
 
-## 8. Rechtsgrundlagen
+## 10. Rechtsgrundlagen
 
 Die Verarbeitung personenbezogener Daten erfolgt, soweit einschlägig, auf Grundlage der Datenschutz-Grundverordnung (DSGVO).
 
 Je nach Verarbeitungsvorgang kommen insbesondere folgende Rechtsgrundlagen in Betracht:
 
-- Art. 6 Abs. 1 lit. b DSGVO für die Bearbeitung angeforderter Supportleistungen und vorvertraglicher Anfragen
+- Art. 6 Abs. 1 lit. a DSGVO für Werbung über Google AdMob auf Grundlage der Einwilligung
+- Art. 6 Abs. 1 lit. b DSGVO für Käufe in der App und für die Bearbeitung angeforderter Supportleistungen und vorvertraglicher Anfragen
 - Art. 6 Abs. 1 lit. f DSGVO für die Wahrung berechtigter Interessen, insbesondere für die sichere Bereitstellung der Website und die Bearbeitung von Supportanfragen
 - Art. 6 Abs. 1 lit. c DSGVO, soweit eine gesetzliche Verpflichtung zur Aufbewahrung oder Verarbeitung besteht
 
 Die lokale Verarbeitung von Daten innerhalb der App erfolgt zur Bereitstellung der vom Nutzer gewünschten App-Funktionen.
 
-## 9. Empfänger personenbezogener Daten
+## 11. Empfänger personenbezogener Daten
 
 Eine regelmäßige Übermittlung persönlicher Lohn- und Dienstplandaten an den App-Betreiber findet nicht statt.
 
@@ -128,10 +158,12 @@ Eine Verarbeitung durch Dritte kann insbesondere in folgenden Fällen stattfinde
 - bei Online-Abrufen öffentlicher Referenzdaten durch die jeweiligen Informationsanbieter
 - bei Aufruf dieser Datenschutzerklärung durch GitHub Pages
 - bei freiwilligen Support-Anfragen über den verwendeten E-Mail-Dienst
+- Google Ireland Limited beim Laden von Werbung über AdMob und bei Käufen über Google Play
+- Apple Distribution International Ltd. bei Käufen über den App Store
 
-Eine Weitergabe zu Werbe- oder Analysezwecken ist in der untersuchten App-Version nicht vorgesehen.
+Eine Weitergabe von Daten zu Werbezwecken erfolgt ausschließlich im Rahmen der in Abschnitt 7 beschriebenen Werbeeinblendungen über Google AdMob.
 
-## 10. Speicherdauer
+## 12. Speicherdauer
 
 Die innerhalb der App gespeicherten Daten verbleiben grundsätzlich auf dem Gerät des Nutzers, bis sie vom Nutzer gelöscht oder die App beziehungsweise ihre Daten entfernt werden.
 
@@ -139,7 +171,7 @@ Support-Nachrichten und freiwillig übermittelte Anhänge werden bis zum Abschlu
 
 Für technische Zugriffsdaten bei GitHub Pages gelten die Speicher- und Löschregelungen von GitHub.
 
-## 11. Rechte betroffener Personen
+## 13. Rechte betroffener Personen
 
 Betroffene Personen haben nach Maßgabe der gesetzlichen Voraussetzungen insbesondere folgende Rechte:
 
@@ -154,7 +186,7 @@ Zur Wahrnehmung dieser Rechte kann eine Anfrage an folgende E-Mail-Adresse geric
 
 support.lohnapp@icloud.com
 
-## 12. Beschwerderecht bei einer Datenschutzaufsichtsbehörde
+## 14. Beschwerderecht bei einer Datenschutzaufsichtsbehörde
 
 Betroffene Personen haben das Recht, sich bei einer Datenschutzaufsichtsbehörde über die Verarbeitung ihrer personenbezogenen Daten zu beschweren.
 
@@ -164,13 +196,13 @@ Für den Verantwortlichen in Nordrhein-Westfalen ist insbesondere die folgende B
 
 https://www.ldi.nrw.de/
 
-## 13. Keine automatisierte Entscheidungsfindung
+## 15. Keine automatisierte Entscheidungsfindung
 
 LohnApp dient der Berechnung und Darstellung von Lohn- und Arbeitszeitinformationen. Die App trifft keine automatisierten Entscheidungen mit rechtlicher Wirkung oder ähnlich erheblicher Beeinträchtigung im Sinne von Art. 22 DSGVO.
 
 Die angezeigten Berechnungsergebnisse dienen der Information und ersetzen keine verbindliche Lohnabrechnung oder steuerliche Beratung.
 
-## 14. Änderungen dieser Datenschutzerklärung
+## 16. Änderungen dieser Datenschutzerklärung
 
 Diese Datenschutzerklärung kann angepasst werden, wenn sich Funktionen der App, die Datenverarbeitung oder rechtliche Anforderungen ändern.
 
