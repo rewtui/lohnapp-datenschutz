@@ -1,6 +1,6 @@
 # Datenschutzerklärung – LohnApp – Lohn & Dienstplan
 
-**Stand: 21. Dezember 2026**
+**Stand: 24. Dezember 2026**
 
 ## 1. Verantwortlicher
 
@@ -45,6 +45,8 @@ Die App speichert die für ihre Funktionen erforderlichen Informationen lokal au
 Der PDF-Import kann über die App oder die zugehörige iOS-Share-Extension erfolgen. Die Share-Extension übergibt importierte PDF-Dateien über einen gemeinsamen lokalen App-Speicher an die Hauptanwendung. Unter Android kann der PDF-Import zusätzlich über die Teilen-Funktion des Systems erfolgen; die Datei wird dabei nur an die App auf demselben Gerät übergeben.
 
 Eine automatische Übermittlung dieser Dateien an einen externen Server des App-Betreibers findet nach der vorgesehenen Funktionsweise nicht statt.
+
+**Gerätesicherung (iCloud-Backup und Google-Sicherung):** Hat der Nutzer auf seinem Gerät die Sicherung des Betriebssystems eingeschaltet, können die in der App gespeicherten Daten, einschließlich Dienstplänen und Lohnangaben, Teil dieser Sicherung sein. Sie werden dann im iCloud-Konto (Apple) beziehungsweise im Google-Konto des Nutzers gespeichert und können beim Einrichten eines neuen Geräts wiederhergestellt werden. Der App-Betreiber hat auf diese Sicherungen keinen Zugriff. Der Nutzer kann die Sicherung in den Einstellungen seines Geräts ausschalten. Es gelten die Datenschutzbestimmungen von Apple (https://www.apple.com/legal/privacy/) bzw. Google (https://policies.google.com/privacy).
 
 Der Nutzer ist selbst dafür verantwortlich, sein Gerät vor dem Zugriff unbefugter Personen zu schützen.
 
@@ -103,7 +105,7 @@ Beim Laden von Werbung können insbesondere folgende Daten an Google übermittel
 
 Ohne Einwilligung werden, soweit möglich, nur nicht personalisierte Anzeigen ausgeliefert.
 
-Dienstpläne, Lohnabrechnungen, Steuerklassen oder Berechnungsergebnisse werden nicht an Google übermittelt.
+Dienstpläne, Lohnabrechnungen, Steuerklassen oder Berechnungsergebnisse werden für die Werbung nicht an Google übermittelt.
 
 Rechtsgrundlage ist die Einwilligung des Nutzers (Art. 6 Abs. 1 lit. a DSGVO, § 25 Abs. 1 TDDDG). Google kann Daten auch in den USA verarbeiten; Google ist nach dem EU-US Data Privacy Framework zertifiziert. Weitere Informationen:
 
@@ -160,12 +162,15 @@ Eine Verarbeitung durch Dritte kann insbesondere in folgenden Fällen stattfinde
 - bei freiwilligen Support-Anfragen über den verwendeten E-Mail-Dienst
 - Google Ireland Limited beim Laden von Werbung über AdMob und bei Käufen über Google Play
 - Apple Distribution International Ltd. bei Käufen über den App Store
+- Apple beziehungsweise Google, wenn der Nutzer die Sicherung seines Geräts eingeschaltet hat (siehe Abschnitt 4)
 
 Eine Weitergabe von Daten zu Werbezwecken erfolgt ausschließlich im Rahmen der in Abschnitt 7 beschriebenen Werbeeinblendungen über Google AdMob.
 
 ## 12. Speicherdauer
 
 Die innerhalb der App gespeicherten Daten verbleiben grundsätzlich auf dem Gerät des Nutzers, bis sie vom Nutzer gelöscht oder die App beziehungsweise ihre Daten entfernt werden.
+
+Ist die Sicherung des Geräts eingeschaltet, können Daten zusätzlich in der Sicherung im iCloud- oder Google-Konto des Nutzers enthalten sein. Wie lange sie dort gespeichert bleiben, richtet sich nach den Regelungen von Apple beziehungsweise Google.
 
 Support-Nachrichten und freiwillig übermittelte Anhänge werden bis zum Abschluss des jeweiligen Supportfalls aufbewahrt und anschließend gelöscht, soweit keine gesetzlichen Aufbewahrungspflichten oder sonstigen rechtmäßigen Gründe entgegenstehen.
 
